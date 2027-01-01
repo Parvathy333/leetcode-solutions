@@ -1,0 +1,19 @@
+name: Sync LeetCode
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 18 * * *" # Runs daily at 18:00 UTC (11:30 PM IST)
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Sync LeetCode Submissions
+        uses: joshcai/leetcode-sync@v1.7
+        with:
+          github-token: ${{ github.token }}
+          leetcode-csrf-token: ${{ secrets.LEETCODE_CSRF_TOKEN }}
+          leetcode-session: ${{ secrets.LEETCODE_SESSION }}
+          destination-folder: "leetcode"
+          verbose: true
