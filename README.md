@@ -1,21 +1,18 @@
 # LeetCode Solutions
 
-Accepted LeetCode practice solutions, automatically synced via GitHub Actions.
+A collection of accepted LeetCode practice solutions, automatically synced to GitHub for revision and progress tracking.
 
-**Total Problems:** 14
+## Overview
 
-## Summary
+- **Platform:** [LeetCode](https://leetcode.com/)
+- **Focus:** Data structures, algorithms, and SQL
+- **Languages:** Python, SQL
 
-| Language | Solutions |
-| :--- | ---: |
-| SQL | 8 |
-| Python | 6 |
+## Repository Structure
 
-## Structure
+- `leetcode/` — Problem folders containing each accepted solution and its problem statement.
+- `.github/workflows/sync_leetcode.yml` — GitHub Actions workflow that runs daily to sync new accepted submissions (`18:00 UTC` / `11:30 PM IST`).
 
-- `leetcode/` — Accepted problem folders containing the solution file and problem statement.
-- `.github/workflows/sync_leetcode.yml` — Scheduled daily sync (`18:00 UTC` / `11:30 PM IST`).
+## Syncing
 
-## Notes
-
-Solutions are synced directly from accepted submissions on LeetCode for ongoing practice and reference.
+Solutions are fetched directly from accepted submissions on LeetCode via GitHub Actions, so new problems solved from any device are added automatically.
